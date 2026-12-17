@@ -1,7 +1,9 @@
-<h1 align="center">Alexis Maqueda Durazno</h1>
 <p align="center">
-  <b>Ingeniero en Sistemas Computacionales</b> · Desarrollador Web y Soporte TI en <b>ProAmpac</b><br>
-  Querétaro, México
+  <picture>
+    <source media="(prefers-color-scheme: dark)" srcset="assets/profile-dark.svg">
+    <source media="(prefers-color-scheme: light)" srcset="assets/profile-light.svg">
+    <img src="assets/profile-dark.svg" alt="Alexis Maqueda Durazno — Ingeniero en Sistemas Computacionales. Desarrollo web, soporte TI, automatización y ciberseguridad en Querétaro, México." width="100%">
+  </picture>
 </p>
 
 <p align="center">
@@ -62,3 +64,4 @@
 ---
 
 <p align="center"><i>Abierto a oportunidades en desarrollo de software y TI.</i></p>
+<p align="center"><sub>La tarjeta superior se genera con <code>scripts/generate_profile.py</code> y se actualiza a diario con GitHub Actions.</sub></p>
