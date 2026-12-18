@@ -1319,6 +1319,7 @@
 <rect x="724" y="802" width="10" height="10" rx="2" fill="#eaeef2" opacity="0.7"/>
 <rect x="724" y="815" width="10" height="10" rx="2" fill="#eaeef2" opacity="0.7"/>
 <rect x="724" y="828" width="10" height="10" rx="2" fill="#eaeef2" opacity="0.7"/>
+<rect x="724" y="841" width="10" height="10" rx="2" fill="#eaeef2" opacity="0.7"/>
 <text x="772" y="766" font-family="ui-monospace,SFMono-Regular,Consolas,monospace" font-size="16" font-weight="400" fill="#59636e" text-anchor="start">lenguajes</text>
 <text x="772" y="790" font-family="ui-monospace,SFMono-Regular,Consolas,monospace" font-size="15" font-weight="400" fill="#1f2328" text-anchor="start">CSS</text>
 <rect x="922" y="779" width="160" height="10" rx="5" fill="#eaeef2"/>
